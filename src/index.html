@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Gestor de tareas en JavaScript</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <h1>Gestor de tareas en JavaScript</h1>
+    <p>App de gestión de tareas</p>
+  </header>
+
+  <main>
+    <section>
+      <h2>Agregar nueva tarea</h2>
+      <div class="form-tarea">
+        <label for="input-tarea">Descripción de la tarea</label>
+        <input
+          type="text"
+          id="input-tarea"
+          placeholder="Ej. Preparar presentación de PWA"
+        >
+        <button id="btn-agregar">Agregar tarea</button>
+      </div>
+      <p id="mensajeError" class="mensajeError"></p>
+    </section>
+
+    <section>
+      <h2>Lista de tareas</h2>
+      <p id="total-tareas">Total de tareas: 0</p>
+      <ul id="lista-tareas"></ul>
+    </section>
+  </main>
+
+  <footer>
+    <small>
+      App de introducción a JavaScript y PWA. Creada por David Lotero, Sebastian Daza y Luis Hernandez.
+    </small>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
